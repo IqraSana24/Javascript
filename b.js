@@ -1,0 +1,10 @@
+let a=10;
+a=25;
+let a=10;
+var b=25;
+b=35;
+b=66;
+var b=12;
+const x=20;
+x=30;
+const x=20;

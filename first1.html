@@ -1,0 +1,15 @@
+<html>
+    <head>
+        <title>Example</title>
+    </head>
+    <body>
+        <h2>ES6 Module</h2>
+        <p id="factorial"></p>
+        <p id="student"></p>
+        <script type="module">
+            import {fact,student} from "./first.js";
+            document.getElementById("factorial").innerHTML="Factorial of 5 is:" + fact(5);
+            document.getElementById("student").innerHTML="Student:" + student.name + "<br>" + "Age:" + student.age + "<br>" + "Reg No:" + student.regNo;
+        </script>
+    </body>
+</html>

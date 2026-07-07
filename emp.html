@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Import Export Module</title>
+</head>
+<body>
+
+<h2>Employee Details</h2>
+<p id="emp"></p>
+
+<h2>Largest Element</h2>
+<p id="largest"></p>
+
+<script type="module">
+    import { emp,findLargest } from "./emp1.js";
+
+    document.getElementById("emp").innerHTML =
+        "Employee ID: " + emp.empId + "<br>" +
+        "Employee Name: " + emp.empName + "<br>" +
+        "Department: " + emp.department + "<br>" +
+        "Salary: " + emp.salary + "<br>" +
+        "City: " + emp.city;
+
+    document.getElementById("largest").innerHTML =
+        "Largest Element: " + findLargest(12, 10, 35, 53, 8);
+</script>
+
+</body>
+</html>

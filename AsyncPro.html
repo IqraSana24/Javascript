@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Async Programming</h1>
+    <button onclick="start()">Start</button>
+    <p id="output"></p>
+    <script>
+        function start(){
+            document.getElementById("output").innerHTML="First Line <br>" 
+            setTimeout(function (){
+                document.getElementById("output").innerHTML += "Second line at the last <br>";
+            },3000);
+            document.getElementById("output").innerHTML += "Third Line.<br><br>"      
+         }
+
+    </script>
+</body>
+</html>

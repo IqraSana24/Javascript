@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <title>Two objects</title>
+    </head>
+    <body>
+        <script>
+            let car1={make:"Toyota",model:"Fortuner",year:2020};
+            function Car(make,model,year){
+                this.make=make;
+                this.model=model;
+                this.year=year; 
+            }
+            let car2=new Car("Honda","Civic",2023);
+            document.write("---Car1 Prop---"+ "<br>");
+            for(let x in car1){
+                document.write(x + ":" + car1[x] + "<br>");
+            }
+            document.write("---Car2 Prop---" + "<br>");
+            document.write("Make:" + car2.make + "<br>");
+            document.write("Model:" + car2.model + "<br>");
+            document.write("Year:" + car2.year + "<br>");
+         </script>
+    </body>
+</html>
+<!--create two objects by using literals and new keyword with different properties for car, access the properties using for in loop of one of that, another one access with reference variable-->
+
+
+
+<!-- <div class="box" class="event-box">Use mouse here</div>
+                <div class="result-box">
+                    <p id="eventName">event name will be shown here.</p>
+                    <p id="eventDetails">event details will show here.</p>
+                </div>
+                <script>
+                    const mouseBox=document.getElementById("mousebox");
+                    const eventName=document.getElementById("eventName");
+                    const eventDetails=document.getElementById("eventDetails");
+                    mouseBox.addEventListener("click",function(){
+                        eventName.innerHTML="Event: click";
+                        eventDetails.innerHTML="You clicked the box one time.";
+                        mouseBox.style.backgroundcolor="purple";
+                        mouseBox.innerHTML="Clicked";
+                    
+                    }); -->

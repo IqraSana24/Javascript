@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mouse Events in JavaScript</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .box1{
+            width:500px;
+            height:250px;
+            border:3px solid black;
+            margin:auto;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            font-size:22px;
+            font-weight:bold;
+            cursor:pointer;
+            transition:0.3s;
+            background-color:lightgray;
+        }
+
+        .box2{
+            width:500px;
+            height:150px;
+            border:3px solid black;
+            margin:30px auto;
+            padding-top:20px;
+            background-color:#f4f4f4;
+        }
+
+        p{
+            font-size:18px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Mouse Events in JavaScript</h1>
+<div class="box1" id="mouseBox">
+    Use Mouse Here
+</div>
+<div class="box2">
+    <h2 id="eventName">Event Name</h2>
+    <p id="eventDetails">Description of the event will appear here.</p>
+</div>
+<script>
+let mouseBox = document.getElementById("mouseBox");
+let eventName = document.getElementById("eventName");
+let eventDetails = document.getElementById("eventDetails");
+function showEvent(name, description, color){
+    eventName.innerHTML = "Event : " + name;
+    eventDetails.innerHTML = description;
+    mouseBox.style.backgroundColor = color;
+}
+mouseBox.addEventListener("click", function(){
+    showEvent("Click",
+    "You clicked the box once.",
+    "purple");
+});
+
+mouseBox.addEventListener("dblclick", function(){
+    showEvent("Double Click",
+    "You double-clicked the box.",
+    "orange");
+});
+
+// Mouse Over
+mouseBox.addEventListener("mouseover", function(){
+    showEvent("Mouse Over",
+    "Mouse entered the box.",
+    "green");
+});
+
+// Mouse Out
+mouseBox.addEventListener("mouseout", function(){
+    showEvent("Mouse Out",
+    "Mouse left the box.",
+    "gray");
+});
+
+// Mouse Down
+mouseBox.addEventListener("mousedown", function(){
+    showEvent("Mouse Down",
+    "Mouse button is pressed.",
+    "red");
+});
+
+// Mouse Up
+mouseBox.addEventListener("mouseup", function(){
+    showEvent("Mouse Up",
+    "Mouse button is released.",
+    "blue");
+});
+
+// Mouse Move
+mouseBox.addEventListener("mousemove", function(){
+    showEvent("Mouse Move",
+    "Mouse is moving inside the box.",
+    "yellow");
+});
+
+</script>
+
+</body>
+</html>

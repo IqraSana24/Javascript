@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <title>Keyboard Events</title>
+    </head>
+    <body>
+        <h1>Keyboard Events</h1>
+        <p>Type something in the input box. </p>
+        <input type="text" id="textBox" placeholder="Type here"/>
+        <p id="result">Keyboard event will show here.</p>
+        <script>
+            const textbox=document.getElementById("textBox");
+            const result=document.getElementById("result");
+            textBox.addEventListener("keydown",function(event){
+                result.innerHTML="key down:" + event.key;
+            });
+            textBox.addEventListener("keyup",function(event){
+                result.innerHTML="key up:" + event.key;
+            });
+        </script>
+    </body>
+</html>

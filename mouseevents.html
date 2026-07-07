@@ -1,0 +1,25 @@
+<html>
+    <head>
+        <title>events</title>
+    </head>
+    <body>
+        <p id="result">Event will be displayed here.</p>
+        <button id="clickBtn">Click</button>
+        <button id="dblClickBtn">Double Click</button>
+        <button id="overBtn">Mouse Over</button>
+        <button id="outBtn">Mouse Out</button>
+        <button id="upBtn">Mouse Up</button>
+        <button id="downBtn">Mouse Down</button>
+        <button id="moveBtn">Mouse Move</button>
+        <script>
+            const result=document.getElementById("result");
+            document.getElementById("clickBtn").addEventListener("click",function(){result.innerHTML="Click Event";});
+            document.getElementById("dblClickBtn").addEventListener("dblclick",function(){result.innerHTML="Double Click Event";});
+            document.getElementById("overBtn").addEventListener("mouseover",function(){result.innerHTML="Mouse Over Event";});
+            document.getElementById("outBtn").addEventListener("mouseout",function(){result.innerHTML="Mouse Out Event";});
+            document.getElementById("upBtn").addEventListener("mouseup",function(){result.innerHTML="Mouse Up Event";});
+            document.getElementById("downBtn").addEventListener("mousedown",function(){result.innerHTML="Mouse Down Event";});
+            document.getElementById("moveBtn").addEventListener("mousemove",function(){result.innerHTML="Mouse Move Event-x:"+ event.offsetX + ",Y:" + event.offsetY;});
+        </script>
+    </body>
+</html>

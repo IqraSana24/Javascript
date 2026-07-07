@@ -1,0 +1,73 @@
+<html>
+    <head>
+        <title>Mouse Events in JavaScript</title>
+        <style>
+            body{
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 30px;
+            }
+            .box1{
+            width:500px;
+            height:250px;
+            border:3px solid black;
+            margin:auto;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            font-size:22px;
+            font-weight:bold;
+            cursor:pointer;
+            transition:0.3s;
+            background-color:lightgray;
+        }
+            .box2{
+            width:500px;
+            height:150px;
+            border:3px solid black;
+            margin:30px auto;
+            padding-top:20px;
+            background-color:#f4f4f4;
+        }
+            p{
+            font-size:18px;
+            }
+            
+            
+
+        </style>
+    </head>
+    <body>
+        <h1>Mouse Events in JavaScript</h1>
+                <div class="box1" id="mouseBox">Use Mouse Here</div><br>
+                <div class="box2">
+                    <h2 id="eventName">Event Name</h2>
+                     <p id="eventDetails">Description of the event will appear here.</p>
+                </div>
+                <script>
+                    let mouseBox = document.getElementById("mouseBox");
+                    let eventName = document.getElementById("eventName");
+                    let eventDetails = document.getElementById("eventDetails");
+
+                    function showEvent(name, description, color){
+                    eventName.innerHTML = "Event : " + name;
+                    eventDetails.innerHTML = description;
+                    mouseBox.style.backgroundColor = color;
+                    }
+                    mouseBox.addEventListener("click", function(){
+                     showEvent("Click","You clicked the box once.", "purple");
+                    });
+                    mouseBox.addEventListener("dblclick", function(){
+                    showEvent("Double Click","You double-clicked the box.","orange");
+                    });
+
+                </script>
+
+            
+
+        
+    </body>
+</html>
+
+
+<!--write a simple html,css, js code in html page which shows 2 boxes, in the first box it should show all the mouse events, for each event the color should change, the another box should show the name of mouse event and description-->

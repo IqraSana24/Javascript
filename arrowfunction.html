@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Arrow Function Examples</title>
+</head>
+<body>
+    <h1>JavaScript Arrow Function Examples</h1>
+    <script>
+        // 1. Arrow Function with No Parameters
+        const greet = () => {
+            document.write("<h3>1. No Parameter</h3>");
+            document.write("Hello, Welcome!<br><br>");
+        };
+        greet();
+        // 2. Arrow Function with One Parameter
+        const square = num => {
+            return num * num;
+        };
+        document.write("<h3>2. One Parameter</h3>");
+        document.write("Square of 5 = " + square(5) + "<br><br>");
+        // 3. Arrow Function with Multiple Parameters
+        const add = (a, b) => {
+            return a + b;
+        };
+        document.write("<h3>3. Multiple Parameters</h3>");
+        document.write("10 + 20 = " + add(10, 20) + "<br><br>");
+        // 4. Arrow Function with Implicit Return
+        const multiply = (x, y) => x * y;
+
+        document.write("<h3>4. Implicit Return</h3>");
+        document.write("6 × 7 = " + multiply(6, 7) + "<br><br>");
+
+
+        // 5. Arrow Function Returning an Object
+        const student = () => ({
+            name: "Iqra",
+            course: "B.Tech AI & ML"
+        });
+
+        document.write("<h3>5. Returning an Object</h3>");
+        document.write("Name: " + student().name + "<br>");
+        document.write("Course: " + student().course + "<br><br>");
+
+
+        // 6. Recursive Arrow Function (Factorial)
+        const factorial = n => {
+            if (n === 0 || n === 1)
+                return 1;
+            return n * factorial(n - 1);
+        };
+
+        document.write("<h3>6. Recursive Arrow Function (Factorial)</h3>");
+        document.write("Factorial of 5 = " + factorial(5) + "<br><br>");
+
+
+        // 7. Recursive Arrow Function (Fibonacci)
+        const fibonacci = n => {
+            if (n <= 1)
+                return n;
+            return fibonacci(n - 1) + fibonacci(n - 2);
+        };
+
+        document.write("<h3>7. Recursive Arrow Function (Fibonacci)</h3>");
+        document.write("Fibonacci of 8 = " + fibonacci(8) + "<br>");
+
+    </script>
+
+</body>
+</html>

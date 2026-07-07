@@ -1,0 +1,87 @@
+
+<!--write a js code to find whether the given number is happy number or not by taking user input!-->
+ <!DOCTYPE html>
+ <html>
+<head>
+    <title>Happy Number</title>
+</head>
+<body>
+    <h1>Happy Number</h1>
+    <script>
+        let n = prompt("Enter a number");
+        let num = n;
+        while (n != 1 && n != 4) {
+            let sum = 0;
+            while (n > 0) {
+                let d = n % 10;
+                sum = sum + (d * d);
+                n = Math.floor(n / 10);
+            }
+            n = sum;
+        }
+        if (n == 1) {
+            document.write(num + " is a Happy Number");
+        } else {
+            document.write(num + " is Not a Happy Number");
+        }
+    </script>
+
+</body>
+</html> 
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Number Generation</title>
+</head>
+<body>
+
+    <h1 id="happynumbergeneration">
+        Hover over this text to generate happy numbers from 1 to 200
+    </h1>
+
+    <p id="result"></p>
+
+    <script>
+        // Function to check whether a number is Happy
+        function ishappynum(num) {
+            let visited = [];
+
+            while (num != 1 && !visited.includes(num)) {
+                visited.push(num);
+
+                let sum = 0;
+
+                while (num > 0) {
+                    let digit = num % 10;
+                    sum = sum + digit * digit;
+                    num = Math.floor(num / 10);
+                }
+
+                num = sum;
+            }
+
+            return num == 1;
+        }
+
+        // Mouseover event
+        document.getElementById("happynumbergeneration").addEventListener("mouseover", function () {
+
+            let hn = [];
+
+            for (let i = 1; i <= 200; i++) {
+                if (ishappynum(i)) {
+                    hn.push(i);
+                }
+            }
+
+            document.getElementById("result").innerHTML =
+                "<b>Happy Numbers from 1 to 200:</b><br>" + hn.join(", ");
+        });
+    </script>
+
+</body>
+</html>

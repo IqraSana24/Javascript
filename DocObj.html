@@ -1,0 +1,18 @@
+<html>
+    <head>
+        <title>Tag name</title>
+    </head>
+    <body>
+        <p>para 1</p>
+        <p>para 2</p>
+        <p>para 3</p>
+        <p>para 4</p>
+        <button onclick="pTagTotal()">Count P Tags</button>
+        <script>
+            function pTagTotal(){
+                var total=document.getElementsByTagName("p");
+                alert("total p tags:" + total.length);
+            }
+        </script>
+    </body>
+</html>

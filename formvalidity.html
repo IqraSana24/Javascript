@@ -1,0 +1,28 @@
+<html>
+<head>
+    <title>Form Validation</title>
+</head>
+<body>
+    <form name="f1" onsubmit="return validForm()">
+        Name:<input type="text" name="name"><br><br>
+        Password:<input type="password" name="password"><br><br>
+        <input type="submit" value="Submit">
+    </form>
+    <script>
+        function validForm() {
+            var n = document.f1.name.value;
+            var pass = document.f1.password.value;
+            if (n == null || n == "") {
+                alert("Name can't be blank");
+                return false;
+            }
+            else if (pass.length < 6) {
+                alert("Password length must be >6 characters");
+                return false;
+            }
+            alert("Form submitted successfully");
+            return true;
+        }
+    </script>
+</body>
+</html>
